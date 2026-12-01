@@ -61,7 +61,7 @@ export default function NaoEncontrada() {
           .map((p) => ({
             slug: p.slug,
             titulo: p.titulo,
-            subtitulo: p.subtitulo,
+            subtitulo: categoriaCurta(p),
             ano: p.ano,
             imagem: p.thumb ?? p.capa,
           }))}

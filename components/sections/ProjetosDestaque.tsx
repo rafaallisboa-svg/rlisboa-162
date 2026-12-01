@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getProjetosDestaque } from "@/lib/projetos";
+import { categoriaCurta, getProjetosDestaque } from "@/lib/projetos";
 import { responsiva } from "@/lib/imagens";
 import { Cruz } from "@/components/ui/IdvElementos";
 /**
@@ -63,7 +63,7 @@ export function ProjetosDestaque({ fundo = "escuro" }: { fundo?: keyof typeof TE
             <div className="mt-3 grid grid-cols-[1fr_auto] gap-x-4 gap-y-0.5 text-[0.8rem] leading-snug md:grid-cols-[1fr_1fr_auto]">
               <span className={`min-w-0 font-medium ${tema.nome}`}>{p.titulo}</span>
               <span className={`col-span-2 row-start-2 transition-colors md:col-span-1 md:row-start-auto ${tema.sub}`}>
-                {p.subtitulo}
+                {categoriaCurta(p)}
               </span>
               <span className={`col-start-2 row-start-1 font-mono tabular-nums transition-colors md:col-start-3 ${tema.ano}`}>
                 {p.ano}
